@@ -2,7 +2,7 @@ from setuptools import setup
 
 setup(
     name='anomaly_noticer',
-    version='1.0.4',
+    version='1.0.5',
     description='ML-based spam classifier for imageboard posts',
     author='Zer0',
     package_dir={
