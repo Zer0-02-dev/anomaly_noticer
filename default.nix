@@ -4,7 +4,7 @@ with pkgs;
 
 python3Packages.buildPythonPackage rec {
   pname = "anomaly_noticer";
-  version = "1.0.0";
+  version = "1.0.4";
   format = "setuptools";
 
   # Filter the source to only include the files we want to distribute.
